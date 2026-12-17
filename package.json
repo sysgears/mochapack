@@ -94,7 +94,7 @@
     "gitbook-plugin-edit-link": "^2.0.2",
     "gitbook-plugin-github": "^2.0.0",
     "gitbook-plugin-prism": "^2.0.0",
-    "glob": "7.1.4",
+    "glob": "14.0.6",
     "mocha": "9.2.0",
     "np": "5.1.0",
     "nyc": "14.1.1",
